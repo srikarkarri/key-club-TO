@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srikar Karri - T-O Technology Producer 2026–27</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--s1:#141414;--s2:#1c1c1c;--lime:#c8f135;--blue:#4f8dff;--coral:#ff6b6b;--purple:#b983ff;--cyan:#5ef0e8;--white:#f0f0f0;--muted:#666;--border:rgba(255,255,255,0.07)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'Plus Jakarta Sans',sans-serif;overflow-x:hidden;cursor:none}
+#cur{position:fixed;width:12px;height:12px;background:var(--lime);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width 0.2s,height 0.2s;mix-blend-mode:difference}
+#cur2{position:fixed;width:40px;height:40px;border:1.5px solid rgba(198,241,53,0.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:left 0.12s ease,top 0.12s ease,width 0.25s,height 0.25s}
+#splash{position:fixed;inset:0;background:var(--bg);z-index:1000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;transition:opacity 0.6s}
+.sp-name{font-family:'Syne',sans-serif;font-size:clamp(2rem,6vw,4rem);font-weight:800;letter-spacing:-0.04em;background:linear-gradient(90deg,var(--lime),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;opacity:0;animation:fadeUp 0.5s 0.2s ease both}
+.sp-sub{font-size:13px;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;opacity:0;animation:fadeUp 0.5s 0.5s ease both}
+.sp-bar{width:180px;height:2px;background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden;opacity:0;animation:fadeUp 0.3s 0.8s ease both}
+.sp-fill{height:100%;background:linear-gradient(90deg,var(--lime),var(--cyan));animation:fillbar 1.4s 0.9s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fillbar{from{width:0}to{width:100%}}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0.875rem 2rem;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,0.9);backdrop-filter:blur(16px);border-bottom:0.5px solid var(--border)}
+.nl{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;color:var(--lime)}
+.nr{display:flex;gap:1.5rem}
+.nr button{background:none;border:none;color:var(--muted);font-size:12px;letter-spacing:0.06em;text-transform:uppercase;cursor:none;font-family:'Plus Jakarta Sans',sans-serif;transition:color 0.2s}
+.nr button:hover,.nr button.active{color:var(--lime)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:7rem 2rem 4rem;position:relative;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:0.12;animation:drift 9s ease-in-out infinite alternate;pointer-events:none}
+.b1{width:550px;height:550px;background:var(--lime);top:-150px;left:-150px}
+.b2{width:450px;height:450px;background:var(--blue);bottom:-150px;right:-150px;animation-delay:3s}
+.b3{width:280px;height:280px;background:var(--coral);top:35%;left:45%;animation-delay:1.5s}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(40px,25px) scale(1.12)}}
+.hero-inner{position:relative;z-index:1;max-width:820px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(198,241,53,0.08);border:0.5px solid rgba(198,241,53,0.3);border-radius:100px;padding:6px 18px;font-size:11px;color:var(--lime);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:2rem;animation:fadeUp 0.6s 0.1s both}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--lime);animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{box-shadow:0 0 0 0 rgba(198,241,53,0.5)}50%{box-shadow:0 0 0 8px rgba(198,241,53,0)}}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(3.2rem,9vw,6.5rem);font-weight:800;line-height:0.92;letter-spacing:-0.05em;margin-bottom:1.75rem;animation:fadeUp 0.6s 0.2s both}
+.h1-grad{background:linear-gradient(90deg,var(--lime) 0%,var(--cyan) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{font-size:1.05rem;color:var(--muted);line-height:1.75;max-width:520px;margin:0 auto 2.5rem;animation:fadeUp 0.6s 0.3s both}
+.hero-sub b{color:var(--white);font-weight:500}
+.hero-btns{display:flex;gap:1rem;justify-content:center;animation:fadeUp 0.6s 0.4s both}
+.btn-p{background:var(--lime);color:#0a0a0a;border:none;padding:0.8rem 2rem;border-radius:100px;font-weight:700;font-size:0.9rem;cursor:none;font-family:'Plus Jakarta Sans',sans-serif;transition:transform 0.15s}
+.btn-p:hover{transform:scale(1.05)}
+.btn-g{background:transparent;color:var(--white);border:0.5px solid rgba(255,255,255,0.15);padding:0.8rem 2rem;border-radius:100px;font-size:0.9rem;cursor:none;font-family:'Plus Jakarta Sans',sans-serif;transition:border-color 0.2s,transform 0.15s}
+.btn-g:hover{border-color:rgba(255,255,255,0.35);transform:scale(1.04)}
+.ticker-wrap{background:var(--lime);padding:0.65rem 0;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-flex;animation:tick 22s linear infinite}
+.ticker-track span{font-family:'Syne',sans-serif;font-size:12px;font-weight:800;color:#0a0a0a;padding:0 2.5rem;letter-spacing:0.04em;text-transform:uppercase}
+.ticker-track span::after{content:'✦';margin-left:2.5rem}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border-top:0.5px solid var(--border);border-bottom:0.5px solid var(--border)}
+.stat{background:var(--s1);padding:2rem 1rem;text-align:center;transition:background 0.2s}
+.stat:hover{background:var(--s2)}
+.sv{font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;line-height:1}
+.sl{font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:0.04em;line-height:1.4}
+.wrap{max-width:900px;margin:0 auto;padding:0 1.5rem}
+.tab-bar{display:flex;gap:6px;padding:6px;background:var(--s1);border-radius:14px;border:0.5px solid var(--border);flex-wrap:wrap;margin:3rem auto;max-width:900px}
+.tab{flex:1;padding:0.6rem 0.75rem;border-radius:10px;font-size:12px;font-weight:600;cursor:none;border:none;background:transparent;color:var(--muted);font-family:'Plus Jakarta Sans',sans-serif;white-space:nowrap;transition:all 0.2s;text-align:center}
+.tab.on{background:var(--lime);color:#0a0a0a}
+.sec{display:none;padding:0 0 3rem}
+.sec.on{display:block}
+.stag{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:8px;margin-bottom:1rem}
+.stag::before{content:'';width:18px;height:2px;border-radius:2px}
+.stag.lime{color:var(--lime)}.stag.lime::before{background:var(--lime)}
+.stag.blue{color:var(--blue)}.stag.blue::before{background:var(--blue)}
+.stag.coral{color:var(--coral)}.stag.coral::before{background:var(--coral)}
+.stag.purple{color:var(--purple)}.stag.purple::before{background:var(--purple)}
+.stag.cyan{color:var(--cyan)}.stag.cyan::before{background:var(--cyan)}
+.sh2{font-family:'Syne',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;letter-spacing:-0.03em;line-height:1.05;margin-bottom:2rem}
+.exp-card{background:var(--s1);border:0.5px solid var(--border);border-radius:16px;padding:1.75rem;margin-bottom:1rem;position:relative;overflow:hidden;transition:border-color 0.2s,transform 0.2s}
+.exp-card:hover{transform:translateY(-2px)}
+.exp-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2.5px}
+.exp-card.lime::before{background:linear-gradient(90deg,var(--lime),var(--cyan))}
+.exp-card.blue::before{background:linear-gradient(90deg,var(--blue),var(--purple))}
+.exp-card.coral::before{background:linear-gradient(90deg,var(--coral),var(--purple))}
+.ec-label{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;margin-bottom:0.4rem}
+.ec-label.lime{color:var(--lime)}.ec-label.blue{color:var(--blue)}.ec-label.coral{color:var(--coral)}
+.exp-card h3{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;margin-bottom:0.75rem}
+.exp-card p{font-size:0.88rem;line-height:1.75;color:rgba(240,240,240,0.7)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:1rem}
+.chip{font-size:11px;padding:4px 12px;border-radius:100px;font-weight:500}
+.chip.lime{background:rgba(198,241,53,0.1);color:var(--lime);border:0.5px solid rgba(198,241,53,0.25)}
+.chip.blue{background:rgba(79,141,255,0.1);color:var(--blue);border:0.5px solid rgba(79,141,255,0.25)}
+.chip.coral{background:rgba(255,107,107,0.1);color:var(--coral);border:0.5px solid rgba(255,107,107,0.25)}
+.goals-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.gc{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1.5rem;transition:border-color 0.2s,transform 0.2s;cursor:default}
+.gc:hover{border-color:rgba(198,241,53,0.3);transform:translateY(-2px)}
+.gc-icon{font-size:1.4rem;margin-bottom:0.75rem}
+.gc h4{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;margin-bottom:0.5rem}
+.gc p{font-size:0.82rem;line-height:1.65;color:var(--muted)}
+.gc-full{grid-column:1/-1}
+
+/* PORTFOLIO */
+.port-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.port-card{background:var(--s1);border:0.5px solid var(--border);border-radius:16px;overflow:hidden;transition:transform 0.25s,border-color 0.25s;cursor:none}
+.port-card:hover{transform:translateY(-4px);border-color:rgba(198,241,53,0.4)}
+.port-thumb{height:180px;position:relative;overflow:hidden;border-bottom:0.5px solid var(--border)}
+/* BHS AI Club thumbnail - clean white/cream academic site */
+.thumb-ai{background:#fafaf8}
+.thumb-ai .t-nav{height:52px;background:#fff;border-bottom:1.5px solid #0a1f3d;display:flex;align-items:center;padding:0 14px;gap:10px}
+.thumb-ai .t-logo{width:28px;height:28px;border-radius:50%;background:#0a1f3d;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.thumb-ai .t-logo svg{width:16px;height:16px}
+.thumb-ai .t-brand{font-size:10px;font-weight:700;color:#0a1f3d;font-family:Georgia,serif}
+.thumb-ai .t-links{display:flex;gap:10px;margin-left:auto}
+.thumb-ai .t-link{font-size:8px;color:#555}
+.thumb-ai .t-join{font-size:8px;color:#fff;background:#0a1f3d;padding:3px 8px;border-radius:100px}
+.thumb-ai .t-hero{padding:16px 14px 0;background:#fafaf8}
+.thumb-ai .t-tag{font-size:7px;color:#888;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px}
+.thumb-ai .t-h1{font-size:13px;font-weight:800;color:#0a1f3d;font-family:Georgia,serif;line-height:1.2;margin-bottom:8px}
+.thumb-ai .t-sub{font-size:8px;color:#555;line-height:1.5;margin-bottom:10px}
+.thumb-ai .t-btns{display:flex;gap:6px}
+.thumb-ai .t-btn1{font-size:7px;background:#0a1f3d;color:#fff;padding:4px 10px;border-radius:100px}
+.thumb-ai .t-btn2{font-size:7px;border:1px solid #0a1f3d;color:#0a1f3d;padding:4px 10px;border-radius:100px}
+/* MyPath thumbnail - dark navy AI tool */
+.thumb-path{background:#0d1117}
+.thumb-path .t-nav{height:48px;background:#0d1117;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;padding:0 14px;gap:10px}
+.thumb-path .t-logo-p{font-size:11px;font-weight:800;color:#c8f135;letter-spacing:-0.02em;font-family:Georgia,serif}
+.thumb-path .t-logo-sub{font-size:7px;color:rgba(255,255,255,0.4);margin-left:4px}
+.thumb-path .t-nav-links{display:flex;gap:10px;margin-left:auto}
+.thumb-path .t-nav-link{font-size:7.5px;color:rgba(255,255,255,0.5)}
+.thumb-path .t-body{padding:14px}
+.thumb-path .t-label{font-size:7px;color:#c8f135;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px}
+.thumb-path .t-title{font-size:14px;font-weight:800;color:#fff;font-family:Georgia,serif;line-height:1.15;margin-bottom:8px}
+.thumb-path .t-desc{font-size:7.5px;color:rgba(255,255,255,0.4);line-height:1.5;margin-bottom:10px}
+.thumb-path .t-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
+.thumb-path .t-card{background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.08);border-radius:5px;padding:6px;font-size:7px;color:rgba(255,255,255,0.5)}
+.thumb-path .t-card-icon{font-size:10px;margin-bottom:3px}
+/* Key Club Website thumbnail - cream/navy with golden key */
+.thumb-kc{background:#f5f0e8}
+.thumb-kc .t-nav{height:52px;background:#f5f0e8;border-bottom:1.5px solid #0a1f3d;display:flex;align-items:center;padding:0 14px;gap:8px}
+.thumb-kc .t-kc-logo{width:26px;height:26px;border-radius:50%;background:#0a1f3d;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.thumb-kc .t-brand{font-size:10px;font-weight:700;color:#0a1f3d}
+.thumb-kc .t-links{display:flex;gap:8px;margin-left:auto}
+.thumb-kc .t-link{font-size:7.5px;color:#0a1f3d}
+.thumb-kc .t-hero-area{background:#0a1f3d;padding:14px;position:relative;overflow:hidden}
+.thumb-kc .t-hero-bg{position:absolute;inset:0;opacity:0.06;background:repeating-linear-gradient(45deg,#f5c451 0,#f5c451 1px,transparent 0,transparent 50%) 0 0/10px 10px}
+.thumb-kc .t-hero-tag{font-size:7px;color:#f5c451;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:5px;position:relative}
+.thumb-kc .t-hero-h{font-size:12px;font-weight:800;color:#fff;font-family:Georgia,serif;line-height:1.2;margin-bottom:6px;position:relative}
+.thumb-kc .t-hero-sub{font-size:7.5px;color:rgba(255,255,255,0.6);position:relative;margin-bottom:8px}
+.thumb-kc .t-hero-btn{display:inline-block;background:#f5c451;color:#0a1f3d;font-size:7px;font-weight:700;padding:4px 10px;border-radius:100px;position:relative}
+/* This application page thumbnail */
+.thumb-app{background:#0a0a0a}
+.thumb-app .t-nav{height:44px;background:rgba(10,10,10,0.95);border-bottom:0.5px solid rgba(255,255,255,0.07);display:flex;align-items:center;padding:0 12px;gap:8px}
+.thumb-app .t-logo{font-size:10px;font-weight:800;color:#c8f135;font-family:Georgia,serif}
+.thumb-app .t-links{display:flex;gap:8px;margin-left:auto}
+.thumb-app .t-link{font-size:7px;color:#555}
+.thumb-app .t-hero{padding:12px;text-align:center;position:relative}
+.thumb-app .t-blob1{position:absolute;width:80px;height:80px;background:#c8f135;border-radius:50%;filter:blur(30px);opacity:0.1;top:-20px;left:-20px}
+.thumb-app .t-blob2{position:absolute;width:60px;height:60px;background:#4f8dff;border-radius:50%;filter:blur(25px);opacity:0.1;bottom:0;right:0}
+.thumb-app .t-pill{display:inline-block;background:rgba(198,241,53,0.1);border:0.5px solid rgba(198,241,53,0.3);border-radius:100px;padding:3px 10px;font-size:7px;color:#c8f135;margin-bottom:6px}
+.thumb-app .t-h1{font-size:13px;font-weight:800;color:#fff;font-family:Georgia,serif;line-height:1.1;margin-bottom:5px}
+.thumb-app .t-h1 span{background:linear-gradient(90deg,#c8f135,#5ef0e8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.thumb-app .t-sub{font-size:7.5px;color:#555;margin-bottom:8px}
+.thumb-app .t-tabs{display:flex;gap:3px;background:#141414;border-radius:7px;padding:3px}
+.thumb-app .t-tab{flex:1;padding:3px 4px;border-radius:5px;font-size:6.5px;color:#555;text-align:center}
+.thumb-app .t-tab.on{background:#c8f135;color:#0a0a0a;font-weight:700}
+.port-info{padding:1rem 1.25rem}
+.port-tag{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.port-info h4{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;margin-bottom:3px}
+.port-info p{font-size:0.78rem;color:var(--muted);line-height:1.5}
+.port-chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.port-chip{font-size:10px;padding:3px 8px;border-radius:100px;background:rgba(255,255,255,0.05);color:var(--muted);border:0.5px solid var(--border)}
+
+/* SOCIAL IDEAS */
+.ideas{display:flex;flex-direction:column;gap:0.875rem}
+.ir{display:grid;grid-template-columns:48px 1fr;gap:1.25rem;align-items:start;background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1.25rem;transition:border-color 0.2s}
+.ir:hover{border-color:rgba(79,141,255,0.35)}
+.in{width:48px;height:48px;border-radius:12px;background:rgba(79,141,255,0.1);border:0.5px solid rgba(79,141,255,0.2);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:800;color:var(--blue);flex-shrink:0}
+.ir h4{font-size:0.9rem;font-weight:600;margin-bottom:4px}
+.ir p{font-size:0.82rem;line-height:1.6;color:var(--muted)}
+
+/* VIDEO */
+.vid-wrap{background:var(--s1);border:0.5px solid var(--border);border-radius:16px;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.vt-pill{display:inline-block;background:rgba(185,131,255,0.1);border:0.5px solid rgba(185,131,255,0.25);border-radius:100px;padding:5px 14px;font-size:11px;color:var(--purple);margin-bottom:0.875rem;letter-spacing:0.04em}
+.vid-wrap h3{font-family:'Syne',sans-serif;font-size:1.25rem;font-weight:800;line-height:1.3;margin-bottom:0.875rem}
+.vid-wrap>div>p{font-size:0.87rem;line-height:1.7;color:var(--muted)}
+.sbox{background:var(--s2);border-radius:12px;padding:1.25rem}
+.slbl{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--purple);font-weight:600;margin-bottom:1rem}
+.si{display:flex;gap:10px;margin-bottom:0.875rem}
+.si:last-child{margin-bottom:0}
+.st{font-size:11px;color:var(--purple);font-weight:600;min-width:58px;padding-top:1px}
+.sd{font-size:0.81rem;color:rgba(240,240,240,0.55);line-height:1.5}
+
+/* INSTAGRAM */
+.ig-outer{position:relative;overflow:hidden;border-radius:20px;background:var(--s1);border:0.5px solid var(--border)}
+.ig-track{display:flex;transition:transform 0.45s cubic-bezier(0.25,0.46,0.45,0.94)}
+.ig-slide{min-width:100%;padding:1.5rem}
+.ig-phone{width:260px;margin:0 auto;background:#1a1a1a;border-radius:32px;overflow:hidden;border:6px solid #2a2a2a;box-shadow:0 0 0 1px rgba(255,255,255,0.06)}
+.ig-ph-top{height:28px;background:#111;display:flex;align-items:center;justify-content:center}
+.ig-notch{width:80px;height:16px;background:#0a0a0a;border-radius:0 0 12px 12px}
+.ig-feed{background:#000}
+.ig-header{display:flex;align-items:center;gap:8px;padding:8px 10px}
+.ig-avi{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0}
+.ig-name{font-size:11px;font-weight:600;color:#fff}
+.ig-dots{margin-left:auto;color:#666;font-size:14px}
+.ig-img{height:240px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;position:relative;overflow:hidden}
+.ig-img1{background:linear-gradient(135deg,#0d1428 0%,#162444 50%,#1a2a50 100%)}
+.ig-img2{background:linear-gradient(135deg,#051510 0%,#0a2a1e 50%,#0f3528 100%)}
+.ig-img3{background:linear-gradient(135deg,#200a2a 0%,#351440 50%,#1a0828 100%)}
+.ig-post-title{font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;color:#fff;text-align:center;line-height:1.2;padding:0 1rem;z-index:1}
+.ig-post-sub{font-size:10px;color:rgba(255,255,255,0.6);text-align:center;z-index:1}
+.ig-badge{position:absolute;top:10px;left:10px;font-size:9px;padding:3px 8px;border-radius:100px;font-weight:700;letter-spacing:0.04em}
+.ib-lime{background:var(--lime);color:#0a0a0a}
+.ib-teal{background:var(--cyan);color:#0a0a0a}
+.ib-coral{background:var(--coral);color:#fff}
+.ig-actions{display:flex;align-items:center;gap:10px;padding:8px 10px 4px}
+.ig-act-icon{font-size:15px;color:#fff}
+.ig-act-save{margin-left:auto;font-size:15px;color:#fff}
+.ig-likes{font-size:10px;font-weight:600;color:#fff;padding:0 10px}
+.ig-caption{padding:2px 10px 8px;font-size:9.5px;color:rgba(255,255,255,0.7);line-height:1.5}
+.ig-caption b{color:#fff}
+.ig-tags{color:rgba(79,141,255,0.8)}
+.ig-meta{font-size:9px;color:#444;padding:0 10px 10px}
+.ig-controls{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem}
+.ig-btn{background:rgba(255,255,255,0.08);border:0.5px solid var(--border);color:var(--white);padding:0.5rem 1.25rem;border-radius:100px;font-size:12px;cursor:none;font-family:'Plus Jakarta Sans',sans-serif;transition:background 0.2s;font-weight:500}
+.ig-btn:hover{background:rgba(255,255,255,0.15)}
+.ig-btn.active-btn{background:var(--lime);color:#0a0a0a;border-color:var(--lime);font-weight:700}
+.ig-dots-row{display:flex;gap:5px}
+.ig-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.2);cursor:none;transition:background 0.2s,transform 0.2s}
+.ig-dot.on{background:var(--lime);transform:scale(1.3)}
+.ig-desc{padding:1rem 1.5rem 1.5rem;font-size:0.82rem;color:var(--muted);line-height:1.6;border-top:0.5px solid var(--border)}
+@media(max-width:640px){.stats-row,.goals-grid,.port-grid,.vid-wrap{grid-template-columns:1fr}.gc-full{grid-column:1}}
+
+/* IG CAROUSEL V2 */
+.ig-section{padding:0 0 3rem}
+.ig-wrap{display:grid;grid-template-columns:1fr 300px;gap:2.5rem;align-items:start}
+.ig-post-tabs{display:flex;flex-direction:column;gap:0.75rem}
+.ig-ptab{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1rem 1.25rem;cursor:none;transition:border-color 0.2s,background 0.2s;text-align:left;width:100%}
+.ig-ptab.on{border-color:var(--cyan);background:rgba(94,240,232,0.05)}
+.ig-ptab-num{font-size:10px;color:var(--cyan);letter-spacing:0.08em;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.ig-ptab-title{font-family:"Syne",sans-serif;font-size:0.95rem;font-weight:800;color:var(--white);margin-bottom:4px}
+.ig-ptab.on .ig-ptab-title{color:var(--cyan)}
+.ig-ptab-desc{font-size:0.78rem;color:var(--muted);line-height:1.5}
+.ig-strategy{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1.25rem;margin-top:0.5rem}
+.ig-phone-wrap{position:sticky;top:100px}
+.ig-device{width:260px;margin:0 auto;background:#111;border-radius:36px;border:6px solid #222;box-shadow:0 0 0 1px rgba(255,255,255,0.06),0 24px 60px rgba(0,0,0,0.6)}
+.ig-device-top{height:28px;background:#0a0a0a;display:flex;align-items:center;justify-content:center;border-radius:30px 30px 0 0}
+.ig-device-notch{width:84px;height:16px;background:#111;border-radius:0 0 12px 12px}
+.ig-screen{background:#000;overflow:hidden}
+.ig-app-bar{display:flex;align-items:center;padding:8px 12px;border-bottom:0.5px solid rgba(255,255,255,0.08)}
+.ig-app-logo{font-family:"Syne",sans-serif;font-size:13px;font-weight:800;color:#fff;flex:1}
+.ig-stories-row{display:flex;gap:8px;padding:8px 10px;overflow:hidden}
+.ig-story{display:flex;flex-direction:column;align-items:center;gap:3px;flex-shrink:0}
+.ig-story-ring{width:44px;height:44px;border-radius:50%;padding:2px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.ig-story-av{width:100%;height:100%;border-radius:50%;background:#1a1a1a;border:2px solid #000;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#fff}
+.ig-story-lbl{font-size:7.5px;color:rgba(255,255,255,0.5)}
+.ig-post-chrome{border-bottom:0.5px solid rgba(255,255,255,0.08)}
+.ig-post-hdr{display:flex;align-items:center;gap:8px;padding:7px 10px}
+.ig-post-av{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0}
+.ig-post-uname{font-size:10px;font-weight:700;color:#fff}
+.ig-post-subloc{font-size:8px;color:rgba(255,255,255,0.45)}
+.ig-post-ellipsis{margin-left:auto;color:rgba(255,255,255,0.5);font-size:14px}
+.ig-carousel-wrap{position:relative;overflow:hidden;height:248px;background:#111}
+.ig-carousel-track{display:flex;height:100%;transition:transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94)}
+.ig-carousel-slide{min-width:100%;height:100%;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ig-carousel-slide img{width:100%;height:100%;object-fit:cover}
+.ig-slide-badge{position:absolute;top:8px;left:8px;background:rgba(0,0,0,0.55);color:#fff;font-size:8px;padding:3px 7px;border-radius:100px;font-weight:600;z-index:2}
+.ig-slide-ctr{position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.55);color:#fff;font-size:8px;padding:3px 8px;border-radius:100px;font-weight:600;z-index:2}
+.ig-carousel-dots{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);display:flex;gap:3px;z-index:2}
+.ig-cdot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.35);transition:all 0.2s;cursor:none}
+.ig-cdot.on{background:#fff;transform:scale(1.3)}
+.ig-actions-row{display:flex;align-items:center;gap:10px;padding:7px 10px 3px}
+.ig-action-icon{font-size:17px;color:#fff}
+.ig-action-save{margin-left:auto;font-size:17px;color:#fff}
+.ig-likes-row{font-size:9.5px;font-weight:700;color:#fff;padding:0 10px 2px}
+.ig-caption-row{padding:2px 10px 5px;font-size:9px;color:rgba(255,255,255,0.75);line-height:1.55}
+.ig-caption-row b{color:#fff}
+.ig-caption-tags{color:#4f8dff;font-size:8.5px}
+.ig-time-row{font-size:8px;color:rgba(255,255,255,0.3);padding:0 10px 8px}
+.ig-nav-bar{display:flex;justify-content:space-around;padding:8px 0 6px;border-top:0.5px solid rgba(255,255,255,0.08);font-size:18px}
+.ig-device-bottom{height:18px;background:#0a0a0a;border-radius:0 0 30px 30px;display:flex;align-items:center;justify-content:center}
+.ig-home-bar{width:75px;height:4px;background:rgba(255,255,255,0.25);border-radius:2px}
+.ig-slide-text-inner{text-align:center;padding:0 1.25rem;z-index:1}
+.ig-slide-title{font-family:"Syne",sans-serif;font-size:1.05rem;font-weight:800;color:#fff;line-height:1.2;margin-bottom:6px}
+.ig-slide-sub{font-size:9.5px;color:rgba(255,255,255,0.65);margin-bottom:5px}
+.ig-slide-detail{font-size:8.5px;color:rgba(255,255,255,0.38)}
+@media(max-width:700px){.ig-wrap{grid-template-columns:1fr}.ig-phone-wrap{position:static}.ig-post-tabs{flex-direction:row;overflow-x:auto}}
+
+
+/* ══ IG SECTION V3 ══ */
+.ig3-wrap{display:grid;grid-template-columns:1fr 290px;gap:2.5rem;align-items:start}
+.ig3-left{display:flex;flex-direction:column;gap:0.875rem}
+.ig3-tab{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1rem 1.25rem;cursor:none;transition:border-color 0.25s,background 0.25s;text-align:left;width:100%;font-family:'Plus Jakarta Sans',sans-serif}
+.ig3-tab:hover{border-color:rgba(94,240,232,0.3)}
+.ig3-tab.on{border-color:var(--cyan);background:rgba(94,240,232,0.06)}
+.ig3-tab-n{font-size:10px;color:var(--cyan);letter-spacing:0.09em;text-transform:uppercase;font-weight:600;margin-bottom:3px}
+.ig3-tab-title{font-family:'Syne',sans-serif;font-size:0.93rem;font-weight:800;color:var(--white);margin-bottom:3px}
+.ig3-tab.on .ig3-tab-title{color:var(--cyan)}
+.ig3-tab-desc{font-size:0.77rem;color:var(--muted);line-height:1.5}
+.ig3-note{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1.1rem 1.25rem}
+.ig3-note-lbl{font-size:10px;color:var(--lime);letter-spacing:0.09em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.ig3-note-txt{font-size:0.78rem;color:var(--muted);line-height:1.6}
+/* Phone */
+.ig3-phone-wrap{position:sticky;top:90px}
+.ig3-device{width:258px;margin:0 auto;background:#111;border-radius:36px;border:6px solid #1e1e1e;box-shadow:0 0 0 1px rgba(255,255,255,0.05),0 28px 64px rgba(0,0,0,0.7)}
+.ig3-top-bar{height:26px;background:#0a0a0a;border-radius:30px 30px 0 0;display:flex;align-items:center;justify-content:center}
+.ig3-notch{width:82px;height:15px;background:#111;border-radius:0 0 11px 11px}
+.ig3-screen{background:#000;overflow:hidden}
+/* IG App UI */
+.ig3-app-hdr{display:flex;align-items:center;padding:7px 11px;border-bottom:0.5px solid rgba(255,255,255,0.07)}
+.ig3-brand{font-family:'Syne',sans-serif;font-size:13px;font-weight:800;color:#fff;flex:1;letter-spacing:-0.02em}
+.ig3-hdr-icons{display:flex;gap:13px;font-size:16px;color:#fff}
+/* Stories */
+.ig3-stories{display:flex;gap:8px;padding:7px 10px;overflow:hidden;border-bottom:0.5px solid rgba(255,255,255,0.05)}
+.ig3-sv{display:flex;flex-direction:column;align-items:center;gap:3px;flex-shrink:0}
+.ig3-sring{width:42px;height:42px;border-radius:50%;padding:1.5px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.ig3-sav{width:100%;height:100%;border-radius:50%;border:2px solid #000;display:flex;align-items:center;justify-content:center;font-size:8.5px;font-weight:700;color:#fff}
+.ig3-sname{font-size:7px;color:rgba(255,255,255,0.45)}
+/* Post header */
+.ig3-post-hdr{display:flex;align-items:center;gap:8px;padding:7px 10px}
+.ig3-av{width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0}
+.ig3-uname{font-size:10px;font-weight:700;color:#fff}
+.ig3-subloc{font-size:8px;color:rgba(255,255,255,0.4)}
+.ig3-more{margin-left:auto;color:rgba(255,255,255,0.45);font-size:13px;letter-spacing:1px}
+/* Carousel */
+.ig3-car-outer{position:relative;overflow:hidden;height:252px;background:#0a0a0a;user-select:none}
+.ig3-car-track{display:flex;height:100%;will-change:transform;transition:transform 0.38s cubic-bezier(0.25,0.46,0.45,0.94)}
+.ig3-car-slide{min-width:100%;height:100%;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column}
+/* Slide counter */
+.ig3-ctr{position:absolute;top:8px;right:9px;background:rgba(0,0,0,0.58);color:#fff;font-size:8px;font-weight:700;padding:3px 8px;border-radius:100px;z-index:5;letter-spacing:0.03em}
+/* Dots */
+.ig3-dots{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);display:flex;gap:4px;z-index:5}
+.ig3-dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,0.3);transition:all 0.22s;cursor:none}
+.ig3-dot.on{background:#fff;transform:scale(1.35)}
+/* Post footer */
+.ig3-post-ftr{border-top:0.5px solid rgba(255,255,255,0.06)}
+.ig3-actions{display:flex;align-items:center;gap:11px;padding:7px 10px 3px}
+.ig3-act{font-size:17px;color:#fff}
+.ig3-act.bk{margin-left:auto}
+.ig3-likes{font-size:9.5px;font-weight:700;color:#fff;padding:0 10px 2px}
+.ig3-cap{padding:2px 10px 5px;font-size:9px;color:rgba(255,255,255,0.75);line-height:1.55}
+.ig3-cap b{color:#fff}
+.ig3-tags{color:#4f8dff;font-size:8.5px}
+.ig3-time{font-size:8px;color:rgba(255,255,255,0.28);padding:0 10px 7px}
+/* Nav bar */
+.ig3-nav{display:flex;justify-content:space-around;align-items:center;padding:7px 0 5px;border-top:0.5px solid rgba(255,255,255,0.07)}
+.ig3-nav-icon{font-size:17px;color:rgba(255,255,255,0.8)}
+.ig3-nav-prof{width:21px;height:21px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#fff}
+.ig3-bottom{height:17px;background:#0a0a0a;border-radius:0 0 30px 30px;display:flex;align-items:center;justify-content:center}
+.ig3-home-bar{width:72px;height:3.5px;background:rgba(255,255,255,0.22);border-radius:2px}
+
+/* ── SLIDE VISUAL STYLES ── */
+/* LEDCON slides */
+.sl-ledcon-1{background:linear-gradient(160deg,#06102a 0%,#0d1e4a 40%,#0a1535 100%)}
+.sl-ledcon-2{background:linear-gradient(160deg,#091228 0%,#0e1c40 100%)}
+.sl-ledcon-3{background:linear-gradient(150deg,#060e20 0%,#0c1830 100%)}
+/* UNICEF slides */
+.sl-uni-1{background:linear-gradient(160deg,#012a1a 0%,#024a28 50%,#01341c 100%)}
+.sl-uni-2{background:linear-gradient(160deg,#011c12 0%,#023820 100%)}
+.sl-uni-3{background:linear-gradient(150deg,#011810 0%,#022a18 100%)}
+/* Spotlight slides */
+.sl-spot-1{background:linear-gradient(160deg,#2a0620 0%,#480a38 50%,#36082c 100%)}
+.sl-spot-2{background:linear-gradient(160deg,#1e0418 0%,#380630 100%)}
+.sl-spot-3{background:linear-gradient(150deg,#180312 0%,#2c0524 100%)}
+
+/* Slide content helpers */
+.sl-badge{position:absolute;top:9px;left:9px;font-size:8px;font-weight:700;padding:3px 9px;border-radius:100px;letter-spacing:0.04em;z-index:3}
+.sl-corner-logo{position:absolute;bottom:9px;right:9px;font-size:7.5px;color:rgba(255,255,255,0.25);letter-spacing:0.06em;text-transform:uppercase;z-index:3}
+.sl-center{text-align:center;padding:0 1.25rem;z-index:2;position:relative}
+.sl-eyebrow{font-size:8px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;font-weight:600;opacity:0.8}
+.sl-headline{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:#fff;line-height:1.1;margin-bottom:8px}
+.sl-subline{font-size:9.5px;color:rgba(255,255,255,0.65);line-height:1.5;margin-bottom:6px}
+.sl-detail{font-size:8.5px;color:rgba(255,255,255,0.38);letter-spacing:0.02em}
+.sl-divider{width:32px;height:1.5px;margin:8px auto;border-radius:1px;opacity:0.5}
+.sl-pill{display:inline-block;padding:4px 12px;border-radius:100px;font-size:8px;font-weight:700;letter-spacing:0.04em;margin-bottom:10px}
+.sl-stat-row{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.sl-stat{background:rgba(255,255,255,0.07);border:0.5px solid rgba(255,255,255,0.12);border-radius:8px;padding:6px 10px;text-align:center}
+.sl-stat-val{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;color:#fff}
+.sl-stat-lbl{font-size:7px;color:rgba(255,255,255,0.45);margin-top:1px;letter-spacing:0.04em}
+/* Decoration rings */
+.sl-ring{position:absolute;border-radius:50%;border:1px solid;pointer-events:none;z-index:1}
+/* Grid pattern overlay */
+.sl-grid{position:absolute;inset:0;opacity:0.04;background-image:linear-gradient(rgba(255,255,255,0.8) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.8) 1px,transparent 1px);background-size:18px 18px;z-index:1}
+/* Stars decoration */
+.sl-stars{position:absolute;inset:0;z-index:1;overflow:hidden}
+@media(max-width:700px){.ig3-wrap{grid-template-columns:1fr}.ig3-phone-wrap{position:static}}
+
+
+/* ── VIDEO PLAYER ── */
+.vid-player-wrap{background:var(--s1);border:0.5px solid var(--border);border-radius:20px;overflow:hidden;margin-bottom:1.5rem;position:relative}
+.vid-player-wrap video{width:100%;display:block;border-radius:14px 14px 0 0;background:#000;max-height:480px;object-fit:contain}
+.vid-player-meta{padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1.25rem;border-top:0.5px solid var(--border)}
+.vid-meta-avi{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--blue));display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0}
+.vid-meta-info{flex:1}
+.vid-meta-title{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:800;color:var(--white);margin-bottom:2px}
+.vid-meta-sub{font-size:0.75rem;color:var(--muted)}
+.vid-meta-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(185,131,255,0.12);border:0.5px solid rgba(185,131,255,0.3);border-radius:100px;padding:4px 12px;font-size:11px;color:var(--purple);font-weight:500}
+.vid-topic-card{background:var(--s1);border:0.5px solid var(--border);border-radius:14px;padding:1.25rem 1.5rem}
+.vid-topic-lbl{font-size:10px;color:var(--cyan);letter-spacing:0.09em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.vid-topic-q{font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;color:var(--white);line-height:1.35;margin-bottom:8px}
+.vid-topic-p{font-size:0.83rem;color:var(--muted);line-height:1.65}
+
+
+/* ── YOUTUBE CARD ── */
+.yt-card{position:relative;border-radius:14px 14px 0 0;overflow:hidden;cursor:pointer;background:#000;display:block;text-decoration:none}
+.yt-card img{width:100%;display:block;transition:transform 0.3s ease,opacity 0.3s ease;opacity:0.85}
+.yt-card:hover img{transform:scale(1.02);opacity:1}
+.yt-play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;background:rgba(255,0,0,0.92);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform 0.2s,background 0.2s;box-shadow:0 4px 24px rgba(0,0,0,0.5)}
+.yt-card:hover .yt-play-btn{transform:translate(-50%,-50%) scale(1.12);background:rgba(255,0,0,1)}
+.yt-play-arrow{width:0;height:0;border-style:solid;border-width:13px 0 13px 26px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.yt-duration{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.8);color:#fff;font-size:11px;font-weight:600;padding:3px 7px;border-radius:4px;letter-spacing:0.03em}
+.yt-label{position:absolute;top:10px;left:10px;background:rgba(0,0,0,0.65);color:#fff;font-size:9px;font-weight:700;padding:4px 10px;border-radius:100px;letter-spacing:0.06em;text-transform:uppercase}
+
+</style>
+</head>
+<body>
+<div id="cur"></div>
+<div id="cur2"></div>
+<div id="splash">
+  <div class="sp-name">Srikar Karri</div>
+  <div class="sp-sub">T-O Technology Producer · 2026–27</div>
+  <div class="sp-bar"><div class="sp-fill"></div></div>
+</div>
+<nav>
+  <div class="nl">SK ✦ Tech Producer</div>
+  <div class="nr">
+    <button onclick="goTab(0)" class="active">Experience</button>
+    <button onclick="goTab(1)">Goals</button>
+    <button onclick="goTab(2)">Portfolio</button>
+    <button onclick="goTab(3)">Social Ideas</button>
+    <button onclick="goTab(4)">Video</button>
+    <button onclick="goTab(5)">IG Posts</button>
+  </div>
+</nav>
+<div class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="hero-inner">
+    <div class="pill"><div class="dot"></div>Applying for District Technology Producer 2026–27</div>
+    <h1><span class="h1-grad">Srikar Karri</span><br>wants to build<br>something for YOU.</h1>
+    <p class="hero-sub">Incoming Webmaster at <b>Bridgeland High School Key Club</b>. Builder. Researcher. Ready to serve <b>17,000+ T-O members</b>.</p>
+    <div class="hero-btns">
+      <button class="btn-p" onclick="goTab(0);document.querySelector('.tab-bar').scrollIntoView({behavior:'smooth'})">See My Application ↓</button>
+      <button class="btn-g" onclick="goTab(5);document.querySelector('.tab-bar').scrollIntoView({behavior:'smooth'})">Sample Posts</button>
+    </div>
+  </div>
+</div>
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>Congressional App Challenge Winner</span><span>Presented at the U.S. Capitol</span><span>IEEE Published Researcher</span><span>AI Club Founder & President</span><span>Bridgeland Key Club Webmaster-Elect</span><span>Serving 17,000+ T-O Members</span><span>Congressional App Challenge Winner</span><span>Presented at the U.S. Capitol</span><span>IEEE Published Researcher</span><span>AI Club Founder & President</span><span>Bridgeland Key Club Webmaster-Elect</span><span>Serving 17,000+ T-O Members</span>
+  </div>
+</div>
+<div class="stats-row">
+  <div class="stat"><div class="sv" style="color:var(--lime)">17K+</div><div class="sl">T-O members to serve</div></div>
+  <div class="stat"><div class="sv" style="color:var(--blue)">#1</div><div class="sl">Congressional App Challenge</div></div>
+  <div class="stat"><div class="sv" style="color:var(--coral)">IEEE</div><div class="sl">IEEE Published Researcher</div></div>
+  <div class="stat"><div class="sv" style="color:var(--purple)">100%</div><div class="sl">Committed to every event</div></div>
+</div>
+<div class="wrap">
+<div class="tab-bar">
+  <button class="tab on" onclick="goTab(0)">01 · Experience</button>
+  <button class="tab" onclick="goTab(1)">02 · Goals</button>
+  <button class="tab" onclick="goTab(2)">03 · Portfolio</button>
+  <button class="tab" onclick="goTab(3)">04 · Social Ideas</button>
+  <button class="tab" onclick="goTab(4)">05 · Video</button>
+  <button class="tab" onclick="goTab(5)">06 · IG Posts</button>
+</div>
+
+<!-- TAB 0: EXPERIENCE -->
+<div class="sec on" id="t0">
+  <div class="stag lime">Past Experience</div>
+  <h2 class="sh2">I don't just manage websites.<br>I build things that matter.</h2>
+  <div class="exp-card lime">
+    <div class="ec-label lime">Congressional App Challenge: National Student Technology Competition</div>
+    <h3>Presented at the U.S. Capitol · April 2026</h3>
+    <p>I built OncoGAT, an AI app using graph neural networks to help doctors personalize cancer treatment. Won first place and flew to Washington D.C. to present at the U.S. Capitol. Not a simulation. The actual Capitol.</p>
+    <div class="chips"><span class="chip lime">Congressional App Challenge Winner</span><span class="chip lime">U.S. Capitol Presenter</span></div>
+  </div>
+  <div class="exp-card blue">
+    <div class="ec-label blue">IEEE UEMCON 2025 · Web of Science Indexed</div>
+    <h3>Published Researcher</h3>
+    <p>OncoGAT was published in a peer-reviewed IEEE conference and indexed in the Web of Science Core Collection. Cited alongside professional scientists.</p>
+    <div class="chips"><span class="chip blue">First Author</span><span class="chip blue">Peer Reviewed</span><span class="chip blue">WoS Core Collection</span><span class="chip blue">Best Paper Award</span></div>
+  </div>
+  <div class="exp-card coral">
+    <div class="ec-label coral">Bridgeland High School</div>
+    <h3>AI Club Founder + Key Club Webmaster-Elect</h3>
+    <p>Founded the AI Club at Bridgeland from zero. Elected as Webmaster for next year's Key Club chapter. Already studied Fatima Rojo's Webmaster's Guide and T-O's digital infrastructure before applying.</p>
+    <div class="chips"><span class="chip coral">AI Club Founder</span><span class="chip coral">Webmaster-Elect</span><span class="chip coral">Bridgeland HS · Cypress TX</span></div>
+  </div>
+  <div class="exp-card" style="border-color:rgba(198,241,53,0.2);" onmouseenter="this.style.borderColor='rgba(198,241,53,0.45)'" onmouseleave="this.style.borderColor='rgba(198,241,53,0.2)'">
+    <div style="content:'';position:absolute;top:0;left:0;right:0;height:2.5px;background:linear-gradient(90deg,var(--lime),var(--cyan));"></div>
+    <div class="ec-label lime">Bridgeland High School Key Club · 2026–27</div>
+    <h3>Webmaster-Elect, Club Officer</h3>
+    <p>Elected as Webmaster for Bridgeland High School Key Club for the 2026–27 school year . Responsible for managing the club's digital presence, website, and online communications across all members. Already reviewed the T-O District Webmaster's Guide authored by Technology Producer Fatima Rojo and audited the club's current site ahead of taking the role. This position is exactly what the Technology Producer leads at scale, and I am ready to bring that experience district-wide from day one.</p>
+    <div class="chips">
+      <span class="chip lime">Club Officer, Elected</span>
+      <span class="chip lime">Digital Presence &amp; Website</span>
+      <span class="chip lime">T-O Webmaster's Guide Studied</span>
+      <span class="chip lime">Bridgeland Key Club · 2026–27</span>
+    </div>
+  </div>
+</div>
+
+<!-- TAB 1: GOALS -->
+<div class="sec" id="t1">
+  <div class="stag lime">Specific Goals</div>
+  <h2 class="sh2">Here's exactly what<br>I'll do in year one.</h2>
+  <div class="goals-grid">
+    <div class="gc"><div class="gc-icon">🔍</div><h4>Audit + Modernize the District Site</h4><p>Full audit of tokeyclub.com in 30 days. Fix broken links, update missing clubs, establish a monthly update cycle.</p></div>
+    <div class="gc"><div class="gc-icon">📈</div><h4>Grow Instagram by 30%</h4><p>Set baseline metrics week one. Target 30% growth in reach using consistent content pillars: spotlights, countdowns, shoutouts.</p></div>
+    <div class="gc"><div class="gc-icon">🤝</div><h4>Build the Webmaster Community</h4><p>Shared resource hub of templates, graphic kits, and posting guides for every club webmaster across T-O. Monthly check-in calls.</p></div>
+    <div class="gc"><div class="gc-icon">🤖</div><h4>Bring AI Tools to T-O</h4><p>Use my AI background to build tools that help LTGs and officers create graphics and newsletters faster.</p></div>
+    <div class="gc gc-full"><div class="gc-icon">📖</div><h4>Build the Tech Producer Handbook</h4><p>Write the full Technology Producer Handbook by year-end so whoever comes after me hits the ground running. That's how good leaders leave a legacy.</p></div>
+  </div>
+</div>
+
+<!-- TAB 2: PORTFOLIO -->
+<div class="sec" id="t2">
+  <div class="stag lime">Website Portfolio</div>
+  <h2 class="sh2">I don't talk about building.<br>I ship things.</h2>
+  <div class="port-grid">
+
+    <!-- Card 1: BHS AI Club -->
+    <div class="port-card">
+      <div class="port-thumb thumb-ai">
+        <div class="t-nav">
+          <div class="t-logo">
+            <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="6" r="3.5" stroke="#c8f135" stroke-width="1.5"/><path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#c8f135" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="t-brand">Bridgeland HS AI Club</div>
+          <div class="t-links">
+            <span class="t-link">About</span><span class="t-link">Projects</span><span class="t-link">Officers</span>
+            <span class="t-join">Join Us</span>
+          </div>
+        </div>
+        <div class="t-hero">
+          <div class="t-tag">Student-led · Builder-focused · Future-ready</div>
+          <div class="t-h1">Building the future<br>with AI at Bridgeland.</div>
+          <div class="t-sub">A student-led club exploring artificial intelligence through hands-on projects, workshops, and real-world problem solving.</div>
+          <div class="t-btns"><span class="t-btn1">Our Projects</span><span class="t-btn2">Join Us</span></div>
+        </div>
+      </div>
+      <div class="port-info">
+        <div class="port-tag" style="color:var(--lime)">AI Club · 2025–26</div>
+        <h4>BHS AI Club Website</h4>
+        <p>Full club site with About, Officers, Projects, and Archive pages. Clean academic design built for Bridgeland's AI Club.</p>
+        <div class="port-chips"><span class="port-chip">HTML/CSS</span><span class="port-chip">Multi-page</span><span class="port-chip">GitHub Pages</span></div>
+      </div>
+    </div>
+
+    <!-- Card 2: MyPath -->
+    <div class="port-card">
+      <div class="port-thumb thumb-path">
+        <div class="t-nav">
+          <div>
+            <span class="t-logo-p">BHS</span>
+            <span class="t-logo-sub">Course Navigator</span>
+          </div>
+          <div class="t-nav-links">
+            <span class="t-nav-link">🏠 Home</span>
+            <span class="t-nav-link">🧭 Paths</span>
+            <span class="t-nav-link">⭐ Find My Path</span>
+            <span class="t-nav-link">💬 AI</span>
+          </div>
+        </div>
+        <div class="t-body">
+          <div class="t-label">CFISD 2025–2026 · Course Pathways Navigator</div>
+          <div class="t-title">Your Roadmap to a<br>Successful High School</div>
+          <div class="t-desc">Explore endorsements, plan your 4 years, and get instant answers grounded in the CFISD course handbook.</div>
+          <div class="t-cards">
+            <div class="t-card"><div class="t-card-icon">🎯</div>Find My Path</div>
+            <div class="t-card"><div class="t-card-icon">📅</div>Year Planner</div>
+            <div class="t-card"><div class="t-card-icon">🤖</div>AI Assistant</div>
+          </div>
+        </div>
+      </div>
+      <div class="port-info">
+        <div class="port-tag" style="color:var(--cyan)">Student Tool · 2025–26</div>
+        <h4>BHS Course Pathways Navigator</h4>
+        <p>AI-powered CFISD course guide with endorsement explorer, 4-year planner, graduation requirements, and handbook-grounded AI assistant.</p>
+        <div class="port-chips"><span class="port-chip">HTML/JS</span><span class="port-chip">AI-Powered</span><span class="port-chip">GitHub Pages</span></div>
+      </div>
+    </div>
+
+    <!-- Card 3: Key Club Website -->
+    <div class="port-card">
+      <div class="port-thumb thumb-kc">
+        <div class="t-nav">
+          <div class="t-kc-logo">
+            <svg viewBox="0 0 20 20" fill="none" width="14" height="14">
+              <circle cx="7" cy="7" r="4" stroke="#f5c451" stroke-width="1.5"/>
+              <circle cx="7" cy="7" r="1.5" fill="#f5c451"/>
+              <rect x="10" y="5.5" width="8" height="2.5" fill="#f5c451" rx="0.5"/>
+              <rect x="14" y="8" width="1.5" height="2.5" fill="#f5c451" rx="0.5"/>
+              <rect x="16.5" y="8" width="1.5" height="3.5" fill="#f5c451" rx="0.5"/>
+            </svg>
+          </div>
+          <div class="t-brand">Bridgeland Key Club</div>
+          <div class="t-links">
+            <span class="t-link">Home</span><span class="t-link">About</span><span class="t-link">Officers</span><span class="t-link">Events</span>
+          </div>
+        </div>
+        <div class="t-hero-area">
+          <div class="t-hero-bg"></div>
+          <div class="t-hero-tag">Service Above Self · Bridgeland HS</div>
+          <div class="t-hero-h">Where service meets<br>student leadership.</div>
+          <div class="t-hero-sub">Bridgeland High School Key Club, Texas-Oklahoma District</div>
+          <div class="t-hero-btn">Get Involved</div>
+        </div>
+      </div>
+      <div class="port-info">
+        <div class="port-tag" style="color:var(--coral)">Key Club · 2026</div>
+        <h4>Bridgeland Key Club Website</h4>
+        <p>Full club website with golden key cursor mascot, navy/cream design, officers, events, hours tracker, gallery, and district pages.</p>
+        <div class="port-chips"><span class="port-chip">HTML/CSS/JS</span><span class="port-chip">Custom Cursor</span><span class="port-chip">Multi-page</span></div>
+      </div>
+    </div>
+
+    <!-- Card 4: This Application Page -->
+    <div class="port-card">
+      <div class="port-thumb thumb-app">
+        <div class="t-blob1"></div><div class="t-blob2"></div>
+        <div class="t-nav">
+          <div class="t-logo">SK ✦ Tech Producer</div>
+          <div class="t-links">
+            <span class="t-link">Experience</span><span class="t-link">Goals</span><span class="t-link">Portfolio</span>
+          </div>
+        </div>
+        <div class="t-hero">
+          <div class="t-pill">Applying for Technology Producer 2026–27</div>
+          <div class="t-h1"><span>Srikar Karri</span><br>wants to build<br>something for YOU.</div>
+          <div class="t-sub">Incoming Webmaster · Bridgeland Key Club · 17,000+ members</div>
+          <div class="t-tabs">
+            <span class="t-tab on">Experience</span>
+            <span class="t-tab">Goals</span>
+            <span class="t-tab">Portfolio</span>
+            <span class="t-tab">IG Posts</span>
+          </div>
+        </div>
+      </div>
+      <div class="port-info">
+        <div class="port-tag" style="color:var(--purple)">This Page · 2026</div>
+        <h4>This Application Page</h4>
+        <p>Built from scratch with animated splash, custom cursor, tab navigation, Instagram carousel, and live portfolio. This page is the portfolio.</p>
+        <div class="port-chips"><span class="port-chip">HTML/CSS/JS</span><span class="port-chip">Animations</span><span class="port-chip">Interactive</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- TAB 3: SOCIAL IDEAS -->
+<div class="sec" id="t3">
+  <div class="stag blue">Social Media Ideas</div>
+  <h2 class="sh2">5 ideas to make @tokeyclub<br>actually pop.</h2>
+  <div class="ideas">
+    <div class="ir"><div class="in">01</div><div><h4>Weekly "Division Spotlight" Series</h4><p>Each week, one division's service project featured. LTGs send a photo and 2 sentences. Every part of T-O gets a moment, from Houston to Oklahoma City.</p></div></div>
+    <div class="ir"><div class="in">02</div><div><h4>"Member to Member" Story Takeovers</h4><p>Once a month, a T-O member owns Instagram Stories for a day, sharing their project, their school, their why. Authentic content beats polished every time.</p></div></div>
+    <div class="ir"><div class="in">03</div><div><h4>Canva Template Kit for KCI Partnerships</h4><p>Standardized graphic kits for UNICEF, March of Dimes, and Preferred Charities. Every club posts consistent on-brand content without design skills required.</p></div></div>
+    <div class="ir"><div class="in">04</div><div><h4>Live Coverage at Every Board Event</h4><p>LEDCON, SUMBO, WINBO: real-time Stories with polls, Q&As, behind-the-scenes. Members who can't make it still feel the energy. FOMO becomes motivation.</p></div></div>
+    <div class="ir"><div class="in">05</div><div><h4>"Key Club by the Numbers" Monthly Impact Post</h4><p>End of each month: district-wide service hours, funds raised, members reached. Makes impact tangible. Clubs compete to be featured. Energy goes up.</p></div></div>
+  </div>
+</div>
+
+<!-- TAB 4: VIDEO -->
+<div class="sec" id="t4">
+  <div class="stag purple">Video Topic</div>
+  <h2 class="sh2">My 90-second pitch<br>to the district.</h2>
+
+  <!-- VIDEO PLAYER -->
+  <div class="vid-player-wrap">
+    <a class="yt-card" href="https://youtu.be/JSnmJbMj4NA" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.youtube.com/vi/JSnmJbMj4NA/maxresdefault.jpg" alt="How does Key Club impact its members and the community?" loading="lazy"
+           onerror="this.src='https://img.youtube.com/vi/JSnmJbMj4NA/hqdefault.jpg'">
+      <div class="yt-play-btn"><div class="yt-play-arrow"></div></div>
+      <div class="yt-duration">1:30</div>
+      <div class="yt-label">&#9654; Watch on YouTube</div>
+    </a>
+    <div class="vid-player-meta">
+      <div class="vid-meta-avi">SK</div>
+      <div class="vid-meta-info">
+        <div class="vid-meta-title">How does Key Club impact its members and the community?</div>
+        <div class="vid-meta-sub">Srikar Karri &nbsp;·&nbsp; Technology Producer Candidate 2026-27 &nbsp;·&nbsp; Texas-Oklahoma District</div>
+      </div>
+      <a class="vid-meta-badge" href="https://youtu.be/JSnmJbMj4NA" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px">&#9654; Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- TOPIC CARD -->
+  <div class="vid-topic-card">
+    <div class="vid-topic-lbl">Selected Topic</div>
+    <div class="vid-topic-q">"How does Key Club impact its members and the community?"</div>
+    <div class="vid-topic-p">Service only counts when it reaches someone. This video connects my belief that technology should always have a real person on the other end with what Key Club does every day across 17,000+ T-O members.</div>
+  </div>
+</div>
+
+<!-- TAB 5: INSTAGRAM POSTS -->
+<div class="sec" id="t5">
+  <div class="stag cyan">3 Sample Instagram Posts</div>
+  <h2 class="sh2">Visually rich posts.<br>Swipe inside the phone.</h2>
+  <div class="ig3-wrap">
+
+    <!-- LEFT PANEL -->
+    <div class="ig3-left">
+      <button class="ig3-tab on" onclick="ig3Select(0,this)">
+        <div class="ig3-tab-n">Post 01 · 3 Slides</div>
+        <div class="ig3-tab-title">LEDCON 2027 Announcement</div>
+        <div class="ig3-tab-desc">Event informational carousel. Swipe through the event date, location, and call-to-action slides. Designed to create urgency and drive members to register.</div>
+      </button>
+      <button class="ig3-tab" onclick="ig3Select(1,this)">
+        <div class="ig3-tab-n">Post 02 · 3 Slides</div>
+        <div class="ig3-tab-title">Key Club x UNICEF Partnership</div>
+        <div class="ig3-tab-desc">Global impact carousel. Cover slide, mission stats, and member call-to-action. Ends with a question to maximize comment engagement.</div>
+      </button>
+      <button class="ig3-tab" onclick="ig3Select(2,this)">
+        <div class="ig3-tab-n">Post 03 · 3 Slides</div>
+        <div class="ig3-tab-title">Division Club Spotlight</div>
+        <div class="ig3-tab-desc">Weekly recognition carousel. Club highlight, achievements, and tag-your-club CTA. Repeatable template for every division, every week.</div>
+      </button>
+      <div class="ig3-note">
+        <div class="ig3-note-lbl">Content Strategy</div>
+        <div class="ig3-note-txt">Each post uses a 3-slide carousel format, proven to increase reach by 2-3x over single images because Instagram shows each slide to new audiences. Every post targets a different engagement type: saves (LEDCON), comments (UNICEF), and shares (Spotlight).</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: PHONE -->
+    <div class="ig3-phone-wrap">
+      <div class="ig3-device">
+        <div class="ig3-top-bar"><div class="ig3-notch"></div></div>
+        <div class="ig3-screen">
+          <div class="ig3-app-hdr">
+            <div class="ig3-brand">tokeyclub</div>
+            <div class="ig3-hdr-icons"><span>&#9825;</span><span>&#9992;</span></div>
+          </div>
+          <div class="ig3-stories">
+            <div class="ig3-sv"><div class="ig3-sring"><div class="ig3-sav" style="background:#1a1a1a;color:var(--lime)">+</div></div><div class="ig3-sname">your story</div></div>
+            <div class="ig3-sv"><div class="ig3-sring"><div class="ig3-sav" style="background:#162444">BHS</div></div><div class="ig3-sname">bhskeyclub</div></div>
+            <div class="ig3-sv"><div class="ig3-sring"><div class="ig3-sav" style="background:#0f3528">KCI</div></div><div class="ig3-sname">keyclubintl</div></div>
+            <div class="ig3-sv"><div class="ig3-sring"><div class="ig3-sav" style="background:#351440">LTG</div></div><div class="ig3-sname">todist</div></div>
+          </div>
+          <!-- Post header (dynamic) -->
+          <div class="ig3-post-hdr">
+            <div class="ig3-av" id="ig3Avi"></div>
+            <div><div class="ig3-uname">tokeyclub</div><div class="ig3-subloc" id="ig3Loc"></div></div>
+            <div class="ig3-more">&#8943;</div>
+          </div>
+          <!-- Carousel -->
+          <div class="ig3-car-outer" id="ig3CarOuter"
+            onmousedown="ig3DragStart(event)"
+            onmousemove="ig3DragMove(event)"
+            onmouseup="ig3DragEnd(event)"
+            onmouseleave="ig3DragCancel()"
+            ontouchstart="ig3TouchStart(event)"
+            ontouchmove="ig3TouchMove(event)"
+            ontouchend="ig3TouchEnd(event)">
+            <div class="ig3-car-track" id="ig3Track"></div>
+            <div class="ig3-ctr" id="ig3Ctr">1 / 3</div>
+            <div class="ig3-dots" id="ig3Dots"></div>
+          </div>
+          <!-- Footer -->
+          <div class="ig3-post-ftr">
+            <div class="ig3-actions">
+              <span class="ig3-act" id="ig3Heart">&#9825;</span>
+              <span class="ig3-act">&#128172;</span>
+              <span class="ig3-act">&#10148;</span>
+              <span class="ig3-act bk">&#128278;</span>
+            </div>
+            <div class="ig3-likes" id="ig3Likes"></div>
+            <div class="ig3-cap" id="ig3Cap"></div>
+            <div class="ig3-time" id="ig3Time"></div>
+          </div>
+          <div class="ig3-nav">
+            <span class="ig3-nav-icon">&#127968;</span>
+            <span class="ig3-nav-icon">&#128269;</span>
+            <span class="ig3-nav-icon" style="font-size:14px;border:1.5px solid rgba(255,255,255,0.35);border-radius:5px;padding:1px 4px">+</span>
+            <span class="ig3-nav-icon">&#10084;</span>
+            <div class="ig3-nav-prof">TO</div>
+          </div>
+        </div>
+        <div class="ig3-bottom"><div class="ig3-home-bar"></div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div style="text-align:center;padding:5rem 1.5rem 4rem;border-top:0.5px solid var(--border);margin-top:2rem">
+  <div style="font-family:'Syne',sans-serif;font-size:clamp(2.5rem,7vw,5rem);font-weight:800;letter-spacing:-0.04em;line-height:1;margin-bottom:1.5rem">Service<br><span style="background:linear-gradient(90deg,var(--lime),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Above Self.</span></div>
+  <p style="font-size:1rem;color:var(--muted);max-width:460px;margin:0 auto 2rem;line-height:1.75">I'm a builder who cares about people. Give me this role and I'll make sure every one of T-O's 17,000 members feels seen online.</p>
+  <button class="btn-p" style="font-size:1rem;padding:1rem 2.5rem">Ready to build something great 🚀</button>
+  <div style="font-size:11px;color:rgba(255,255,255,0.18);letter-spacing:0.04em;margin-top:3rem">Srikar Karri · Bridgeland High School · Cypress, TX · May 4, 2026</div>
+</div>
+
+<script>
+setTimeout(()=>{const s=document.getElementById('splash');s.style.opacity='0';setTimeout(()=>s.style.display='none',600)},2400);
+const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
+let mx=0,my=0,cx=0,cy=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+(function animC(){cx+=(mx-cx)*0.1;cy+=(my-cy)*0.1;cur2.style.left=Math.round(cx)+'px';cur2.style.top=Math.round(cy)+'px';requestAnimationFrame(animC)})();
+document.querySelectorAll('button,.port-card,.gc,.ir,.exp-card,.ig-dot,.stat').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='20px';cur.style.height='20px';cur2.style.width='60px';cur2.style.height='60px'});
+  el.addEventListener('mouseleave',()=>{cur.style.width='12px';cur.style.height='12px';cur2.style.width='40px';cur2.style.height='40px'});
+});
+const tabs=document.querySelectorAll('.tab');
+const secs=document.querySelectorAll('.sec');
+const nbs=document.querySelectorAll('.nr button');
+function goTab(i){
+  tabs.forEach(function(t,j){t.classList.toggle('on',j===i);});
+  secs.forEach(function(s,j){s.classList.toggle('on',j===i);});
+  nbs.forEach(function(b,j){b.classList.toggle('active',j===i);});
+  document.querySelector('.wrap').scrollIntoView({behavior:'smooth',block:'start'});
+}
+/* ══ IG3 CAROUSEL ══ */
+function ig3MakeSlides() {
+  return [
+    /* ── POST 0: LEDCON ── */
+    {
+      avi: 'linear-gradient(135deg,#1a2a6c,#b21f1f,#fdbb2d)',
+      loc: 'Texas-Oklahoma District',
+      likes: '1,204 likes',
+      time: '2 hours ago',
+      cap: '<b>tokeyclub</b> LEDCON 2027 is coming, April 8-11, Wichita Falls TX. Awards. Leadership. Elections. 17,000+ members. Talk to your LTG. Be there. <span class="ig3-tags">#TOKeyClub #LEDCON2027 #KeyClub</span>',
+      slides: [
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-ledcon-1';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:180px;height:180px;border-color:rgba(79,141,255,0.15);top:-30px;right:-40px"></div>',
+            '<div class="sl-ring" style="width:120px;height:120px;border-color:rgba(79,141,255,0.1);bottom:10px;left:-30px"></div>',
+            '<div class="sl-badge" style="background:rgba(198,241,53,0.15);color:#c8f135;border:0.5px solid rgba(198,241,53,0.3)">&#128205; COMING SOON</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma Key Club</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:#8ab4f8">Annual District Conference</div>',
+              '<div class="sl-headline" style="font-size:1.5rem">LEDCON<br>2027</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#4f8dff,#c8f135)"></div>',
+              '<div class="sl-subline">April 8-11 &nbsp;&#183;&nbsp; Wichita Falls, TX</div>',
+              '<div class="sl-stat-row">',
+                '<div class="sl-stat"><div class="sl-stat-val" style="color:#c8f135">17K+</div><div class="sl-stat-lbl">Members</div></div>',
+                '<div class="sl-stat"><div class="sl-stat-val" style="color:#4f8dff">4</div><div class="sl-stat-lbl">Days</div></div>',
+                '<div class="sl-stat"><div class="sl-stat-val" style="color:#b983ff">1</div><div class="sl-stat-lbl">District</div></div>',
+              '</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-ledcon-2';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-badge" style="background:rgba(79,141,255,0.2);color:#8ab4f8;border:0.5px solid rgba(79,141,255,0.3)">&#128197; WHAT TO EXPECT</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma Key Club</div>',
+            '<div class="sl-center">',
+              '<div class="sl-headline" style="font-size:1.1rem">What happens<br>at LEDCON?</div>',
+              '<div class="sl-divider" style="background:#4f8dff"></div>',
+              '<div style="display:flex;flex-direction:column;gap:7px;margin-top:8px;text-align:left">',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:13px">&#127942;</span><span style="font-size:9px;color:rgba(255,255,255,0.72);line-height:1.4">District Awards &amp; Recognition</span></div>',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:13px">&#127891;</span><span style="font-size:9px;color:rgba(255,255,255,0.72);line-height:1.4">Leadership Training Sessions</span></div>',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:13px">&#128717;</span><span style="font-size:9px;color:rgba(255,255,255,0.72);line-height:1.4">District Officer Elections</span></div>',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:13px">&#129309;</span><span style="font-size:9px;color:rgba(255,255,255,0.72);line-height:1.4">Connect with 17,000+ Members</span></div>',
+              '</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-ledcon-3';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:200px;height:200px;border-color:rgba(198,241,53,0.1);top:-50px;left:-50px"></div>',
+            '<div class="sl-badge" style="background:rgba(255,107,107,0.2);color:#ff9a9a;border:0.5px solid rgba(255,107,107,0.3)">&#128680; ACTION NEEDED</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma Key Club</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:rgba(255,255,255,0.5)">Don\'t miss out</div>',
+              '<div class="sl-headline" style="font-size:1.2rem">Are You<br>Ready?</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#ff6b6b,#c8f135)"></div>',
+              '<div class="sl-subline">Talk to your LTG today about attending</div>',
+              '<div class="sl-pill" style="background:rgba(198,241,53,0.15);color:#c8f135;border:0.5px solid rgba(198,241,53,0.3);margin-top:6px">Registration opens soon &#8594;</div>',
+              '<div class="sl-detail">Save service hours &nbsp;&#183;&nbsp; Rep your division</div>',
+            '</div>'
+          ].join('');
+          return d;
+        }
+      ]
+    },
+    /* ── POST 1: UNICEF ── */
+    {
+      avi: 'linear-gradient(135deg,#00b4d8,#0077b6)',
+      loc: 'Key Club International',
+      likes: '987 likes',
+      time: '1 day ago',
+      cap: '<b>tokeyclub</b> Key Club partners with UNICEF on the Eliminate Project, fighting tetanus worldwide. Your service hours. Your fundraisers. Global impact. What is your club doing? Drop your school below &#128071; <span class="ig3-tags">#EliminateProject #UNICEF #ServiceAboveSelf</span>',
+      slides: [
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-uni-1';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:160px;height:160px;border-color:rgba(0,180,216,0.2);top:-20px;right:-20px"></div>',
+            '<div class="sl-ring" style="width:100px;height:100px;border-color:rgba(0,180,216,0.12);bottom:20px;left:-10px"></div>',
+            '<div class="sl-badge" style="background:rgba(0,180,216,0.2);color:#5ef0e8;border:0.5px solid rgba(94,240,232,0.35)">&#127758; GLOBAL IMPACT</div>',
+            '<div class="sl-corner-logo">Service Above Self</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:#5ef0e8">Key Club International</div>',
+              '<div class="sl-headline">Key Club<br>&#215; UNICEF</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#5ef0e8,#00b4d8)"></div>',
+              '<div class="sl-subline">The Eliminate Project</div>',
+              '<div class="sl-detail">Fighting maternal &amp; neonatal tetanus worldwide</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-uni-2';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-badge" style="background:rgba(94,240,232,0.12);color:#5ef0e8;border:0.5px solid rgba(94,240,232,0.25)">&#128200; THE MISSION</div>',
+            '<div class="sl-corner-logo">Service Above Self</div>',
+            '<div class="sl-center">',
+              '<div class="sl-headline" style="font-size:1.1rem">Why It<br>Matters</div>',
+              '<div class="sl-divider" style="background:#5ef0e8"></div>',
+              '<div class="sl-stat-row">',
+                '<div class="sl-stat"><div class="sl-stat-val" style="color:#5ef0e8;font-size:0.85rem">100M+</div><div class="sl-stat-lbl">Vaccines<br>Funded</div></div>',
+                '<div class="sl-stat"><div class="sl-stat-val" style="color:#c8f135;font-size:0.85rem">59+</div><div class="sl-stat-lbl">Countries<br>Reached</div></div>',
+              '</div>',
+              '<div style="margin-top:10px;font-size:8.5px;color:rgba(255,255,255,0.5);line-height:1.55">Every dollar raised goes directly<br>toward eliminating a preventable disease</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-uni-3';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:190px;height:190px;border-color:rgba(94,240,232,0.1);bottom:-40px;right:-40px"></div>',
+            '<div class="sl-badge" style="background:rgba(198,241,53,0.15);color:#c8f135;border:0.5px solid rgba(198,241,53,0.3)">&#128170; TAKE ACTION</div>',
+            '<div class="sl-corner-logo">Service Above Self</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:rgba(255,255,255,0.45)">Your club can help</div>',
+              '<div class="sl-headline" style="font-size:1.15rem">Your Hours.<br>Global Change.</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#c8f135,#5ef0e8)"></div>',
+              '<div class="sl-subline">What is your club doing<br>for the Eliminate Project?</div>',
+              '<div class="sl-pill" style="background:rgba(94,240,232,0.12);color:#5ef0e8;border:0.5px solid rgba(94,240,232,0.25)">Drop your school in the comments &#128071;</div>',
+            '</div>'
+          ].join('');
+          return d;
+        }
+      ]
+    },
+    /* ── POST 2: SPOTLIGHT ── */
+    {
+      avi: 'linear-gradient(135deg,#f093fb,#f5576c)',
+      loc: 'T-O Division Spotlight',
+      likes: '2,341 likes',
+      time: '3 days ago',
+      cap: '<b>tokeyclub</b> Shoutout to Bridgeland HS Key Club for an incredible month of service! &#128588; Serving their community one project at a time. Tag your club to be featured next! <span class="ig3-tags">#DivisionSpotlight #TOKeyClub #ServiceProject</span>',
+      slides: [
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-spot-1';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:170px;height:170px;border-color:rgba(240,147,251,0.15);top:-30px;right:-30px"></div>',
+            '<div class="sl-ring" style="width:110px;height:110px;border-color:rgba(245,87,108,0.1);bottom:10px;left:-20px"></div>',
+            '<div class="sl-badge" style="background:rgba(240,147,251,0.2);color:#f093fb;border:0.5px solid rgba(240,147,251,0.35)">&#11088; SPOTLIGHT</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma District</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:#f093fb">Weekly Feature</div>',
+              '<div class="sl-headline">Division<br>Spotlight</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#f093fb,#f5576c)"></div>',
+              '<div class="sl-subline">Bridgeland High School<br>Key Club</div>',
+              '<div class="sl-detail">Cypress, Texas &nbsp;&#183;&nbsp; T-O District</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-spot-2';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-badge" style="background:rgba(245,87,108,0.2);color:#ff9eb3;border:0.5px solid rgba(245,87,108,0.35)">&#127873; THIS MONTH</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma District</div>',
+            '<div class="sl-center">',
+              '<div class="sl-headline" style="font-size:1.05rem">What They<br>Accomplished</div>',
+              '<div class="sl-divider" style="background:#f5576c"></div>',
+              '<div style="display:flex;flex-direction:column;gap:6px;margin-top:8px;text-align:left">',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:12px">&#9989;</span><span style="font-size:8.5px;color:rgba(255,255,255,0.7)">Outstanding community service</span></div>',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:12px">&#9989;</span><span style="font-size:8.5px;color:rgba(255,255,255,0.7)">Consistent member engagement</span></div>',
+                '<div style="display:flex;gap:8px;align-items:center"><span style="font-size:12px">&#9989;</span><span style="font-size:8.5px;color:rgba(255,255,255,0.7)">Leadership &amp; initiative</span></div>',
+              '</div>',
+              '<div class="sl-pill" style="background:rgba(240,147,251,0.12);color:#f093fb;border:0.5px solid rgba(240,147,251,0.25);margin-top:10px">Club of the Week &#127942;</div>',
+            '</div>'
+          ].join('');
+          return d;
+        },
+        function() {
+          var d = document.createElement('div');
+          d.className = 'ig3-car-slide sl-spot-3';
+          d.innerHTML = [
+            '<div class="sl-grid"></div>',
+            '<div class="sl-ring" style="width:200px;height:200px;border-color:rgba(240,147,251,0.08);bottom:-60px;right:-60px"></div>',
+            '<div class="sl-badge" style="background:rgba(198,241,53,0.15);color:#c8f135;border:0.5px solid rgba(198,241,53,0.3)">&#128247; YOUR CLUB NEXT?</div>',
+            '<div class="sl-corner-logo">Texas-Oklahoma District</div>',
+            '<div class="sl-center">',
+              '<div class="sl-eyebrow" style="color:rgba(255,255,255,0.4)">Every week, a new club</div>',
+              '<div class="sl-headline" style="font-size:1.15rem">Tag Us In<br>Your Posts</div>',
+              '<div class="sl-divider" style="background:linear-gradient(90deg,#c8f135,#f093fb)"></div>',
+              '<div class="sl-subline">Use #TOKeyClub so we can<br>see your service in action</div>',
+              '<div class="sl-pill" style="background:rgba(240,147,251,0.12);color:#f093fb;border:0.5px solid rgba(240,147,251,0.25)">Drop your club below &#128071;</div>',
+            '</div>'
+          ].join('');
+          return d;
+        }
+      ]
+    }
+  ];
+}
+
+var ig3Posts = ig3MakeSlides();
+var ig3CurPost = 0;
+var ig3CurSlide = 0;
+var ig3DragX = 0;
+var ig3Dragging = false;
+var ig3TouchX = 0;
+
+function ig3Select(idx, el) {
+  ig3CurPost = idx;
+  ig3CurSlide = 0;
+  document.querySelectorAll('.ig3-tab').forEach(function(t){ t.classList.remove('on'); });
+  el.classList.add('on');
+  ig3Render();
+}
+
+function ig3Render() {
+  var p = ig3Posts[ig3CurPost];
+  document.getElementById('ig3Avi').style.background = p.avi;
+  document.getElementById('ig3Loc').textContent = p.loc;
+  document.getElementById('ig3Likes').textContent = p.likes;
+  document.getElementById('ig3Cap').innerHTML = p.cap;
+  document.getElementById('ig3Time').textContent = p.time;
+  var track = document.getElementById('ig3Track');
+  track.innerHTML = '';
+  track.style.transition = 'none';
+  track.style.transform = 'translateX(0)';
+  p.slides.forEach(function(fn){ track.appendChild(fn()); });
+  ig3RenderSlide();
+}
+
+function ig3RenderSlide() {
+  var p = ig3Posts[ig3CurPost];
+  var track = document.getElementById('ig3Track');
+  track.style.transition = 'transform 0.38s cubic-bezier(0.25,0.46,0.45,0.94)';
+  track.style.transform = 'translateX(-' + (ig3CurSlide * 100) + '%)';
+  document.getElementById('ig3Ctr').textContent = (ig3CurSlide + 1) + ' / ' + p.slides.length;
+  var dotsEl = document.getElementById('ig3Dots');
+  dotsEl.innerHTML = '';
+  for (var i = 0; i < p.slides.length; i++) {
+    var dot = document.createElement('div');
+    dot.className = 'ig3-dot' + (i === ig3CurSlide ? ' on' : '');
+    (function(idx){ dot.addEventListener('click', function(e){ e.stopPropagation(); ig3CurSlide=idx; ig3RenderSlide(); }); })(i);
+    dotsEl.appendChild(dot);
+  }
+}
+
+function ig3Advance(dir) {
+  var max = ig3Posts[ig3CurPost].slides.length - 1;
+  ig3CurSlide = Math.max(0, Math.min(max, ig3CurSlide + dir));
+  ig3RenderSlide();
+}
+
+function ig3DragStart(e) { ig3Dragging = true; ig3DragX = e.clientX; }
+function ig3DragMove(e) { if (ig3Dragging) e.preventDefault(); }
+function ig3DragEnd(e) {
+  if (!ig3Dragging) return;
+  ig3Dragging = false;
+  var diff = ig3DragX - e.clientX;
+  if (Math.abs(diff) > 22) ig3Advance(diff > 0 ? 1 : -1);
+}
+function ig3DragCancel() { ig3Dragging = false; }
+function ig3TouchStart(e) { ig3TouchX = e.touches[0].clientX; }
+function ig3TouchMove(e) { e.preventDefault(); }
+function ig3TouchEnd(e) {
+  var diff = ig3TouchX - e.changedTouches[0].clientX;
+  if (Math.abs(diff) > 22) ig3Advance(diff > 0 ? 1 : -1);
+}
+
+ig3Render();
+
+</script>
+</body>
+</html>
